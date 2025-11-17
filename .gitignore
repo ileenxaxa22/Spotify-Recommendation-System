@@ -1,0 +1,15 @@
+# Environment variables
+.env
+
+# Virtual env
+env/
+venv/
+__pycache__/
+
+# Data files
+*.csv
+!data/kaggle_dataset.csv
+!data/kaggle_cleaned.csv
+
+# Jupyter
+.ipynb_checkpoints/
